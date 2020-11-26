@@ -4,4 +4,4 @@
 #### 4. The data can be subdivided into groups across a multiple-sheet spreadsheet.
 #### 5. If requesting any data from the Ensembl REST API, each sheet can contain a maximum of 1,000 Gene Stable IDs to reference. (This is because each sheet is treated as a single request and Ensembl limits each request to this number of entries.)
 
-(NOTE: Minimal working examples for `*.xlsx`, `*.xls` and `*.ods` spreadsheets can be found in the [test_set](https://github.com/crlsmmns/ensemblx/tree/main/test_sets) directory of the main repository.)
+(NOTE: Minimal working examples for `*.xlsx`, `*.xls` and `*.ods` spreadsheets can be found in the [test_set](https://github.com/crlsmmns/ensemblx/tree/main/test_sets) directory of the main repository. These files contain random barley genes from Ensembl Plants.)
