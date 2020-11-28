@@ -1,3 +1,4 @@
+### Step-by-Step Referencing from IDs in a Spreadsheet (in GIFs)
 #### 1. Open EnsemblX and click `Reference with IDs from Excel`.
 ![Step 1: Open EnsemblX Application](https://github.com/crlsmmns/ensemblx/blob/main/images/reference_step_1_open.gif)
 #### 2. Click `Select File` and choose an Excel document from the file browser that pops up.
