@@ -1,3 +1,4 @@
+### Terminal Commands for Compiling to `*.exe` with pyinstaller
 #### 1. Run the following pyinstaller command to package all the required information into the final directory with the executable application:
 ```
 pyinstaller --onedir --noconsole --add-data="data/barlex_clean_df.csv;data" --add-data="images/ensemblx_icons.ico;images" --add-data="README.md;." --add-data="LICENSE;." --icon="images/ensemblx_icons.ico" --name="EnsemblX" ensemblx.py
