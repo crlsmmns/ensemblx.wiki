@@ -1,3 +1,4 @@
+### Step-by-Step Download and Setup (in GIFs)
 #### 1. Download the `.zip` file of EnsemblX [here](https://github.com/crlsmmns/ensemblx/releases/tag/v2.0.0).
 ![Step 1: Download](https://github.com/crlsmmns/ensemblx/blob/main/images/setup_step_1_download.gif)
 #### 2. Right-click the `.zip` file. Then `Extract all... > Extract`.
