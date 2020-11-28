@@ -27,3 +27,5 @@ Data Fields Returned from BARLEX:
 ### Screenshot of Example Output (Reformatted to Multiple Lines to Fit Screen):
 
 ![Formatted Output Example](https://github.com/crlsmmns/ensemblx/blob/main/images/formatted_output_example.png)
+
+(NOTE: Pre-processed example outputs for `*.xlsx`, `*.xls` and `*.ods` spreadsheets can be found in the [test_set](https://github.com/crlsmmns/ensemblx/tree/main/test_sets) directory of the main repository. These files contain random barley genes from Ensembl Plants and are also the basis for the example screenshots above.)
