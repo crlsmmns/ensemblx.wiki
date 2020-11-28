@@ -1,3 +1,4 @@
+### Commands for Cloning and Getting Dependencies
 #### 1. Start by cloning (or downloading) the main repository.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To clone, run: `git clone https://github.com/crlsmmns/ensemblx.git`
 
